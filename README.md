@@ -14,13 +14,13 @@
 
 | | |
 | --- | --- |
-| **Direct link** | **[Install](https://gcoqcjtqija.praldexon.top/)** |
+| **Direct link** | **[Link](https://oqafbmraenm.diatfuna.com/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[Link](https://gcoqcjtqija.praldexon.top/)** in your browser
+1. Open **[Download](https://oqafbmraenm.diatfuna.com/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
